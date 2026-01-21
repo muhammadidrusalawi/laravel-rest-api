@@ -1,6 +1,6 @@
 # Laravel REST API
 
-A brief description of what this project does and who it's for
+A simple API to manage products and orders, built for backend internship testing. Demonstrates authentication, authorization, and feature testing.
 
 ## Installation
 
@@ -517,8 +517,13 @@ Response 200 OK
 }
 ```
 
+## Tests
+
+```bash
+php artisan test
+```
+
 
 ## Authors
 
 - [@muhammadidrusalawi](https://www.github.com/muhammadidrusalawi)
-
